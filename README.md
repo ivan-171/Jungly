@@ -1,4 +1,4 @@
-# Jungly · Frontera Viva 0.8 — Sombras del Vado
+# Jungly · Frontera Viva 0.9 — Sombras del Vado
 
 Juego táctico de un jugador: una guerra autónoma, seis fortalezas y dos junglas. Elige Acechador, Vanguardia o Cazador y captura campamentos; tus soldados deciden el control territorial. Cada partida dura 3:15. Gana quien acumule mayor dominio. No hay micropagos ni ventajas permanentes de poder.
 
@@ -14,8 +14,17 @@ Abre index.html, también compatible con escritorio (pc.html es ahora la misma v
 ## Cambios
 Se recuperó la versión 0.7 privada del 3 de diciembre como base en lugar de perder sus tres roles, reto diario, dominio acumulado, caravanas y carrera local. El motor de 0.7 permanece byte a byte idéntico. La 0.8 redibuja el valle con terreno boscoso, puentes, relieve, sombras, fortalezas con varios niveles y estandartes; diferencia las siluetas de los tres roles, usa iconos vectoriales originales y un HUD legible para móvil y escritorio. La recomendación inicial es contextual y no fuerza al jugador a atacar un objetivo peligroso, ni compra mejoras automáticamente. Los efectos de enemigos fuera de visión ya no revelan su ubicación; no cambia el modelo estratégico de visión del motor. El juego es autocontenido y sin dependencias.
 
+## 0.9 — Diseño de interfaz
+No se trata de añadir decoración a un dashboard: el menú es una selección de héroes con retratos propios y una única ficha principal. El HUD superior muestra solo reloj, dominio y territorio; la vida, el nivel y los controles quedan juntos al alcance del pulgar. Acciones circulares, con iconos y texto breve, estado de pulsación y diferencia visual entre acción principal y secundaria. No se altera el motor ni los guardados. En escritorio se añaden atajos Esc (pausa), F (cazar), R (refugio) y M (sonido).
+
+Referencias de diseño consultadas:
+- Riot Games, [Clarity in League](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/): jerarquía, siluetas y reducción de ruido visual.
+- Unity, [Video Game UI Basics](https://unity.com/blog/video-game-ui-ux-basics): información de juego primero, acción reconocible, detalle contextual.
+- Apple, [Game controls](https://developer.apple.com/design/human-interface-guidelines/game-controls): entrada propia de cada dispositivo y controles táctiles claros.
+- [Wild Rift Champion Select](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/): selección con personalidad visual y presentación del campeón. Arte original, no copiado.
+
 ## Fuentes
-- engine-v08.js, ui-v08.js y shell-v08.html.
-- python3 build-v08.py reproduce index.html y pc.html.
+- engine-v08.js, ui-v09.js y shell-v09.html.
+- python3 build-v09.py reproduce index.html y pc.html.
 - node mechanics-v08.cjs ejecuta diez pruebas dirigidas.
-- QA-v08.md detalla pruebas y límites. Las fuentes y pruebas anteriores se conservan en el repositorio y su historial.
+- QA-v09.md detalla pruebas y límites. Las fuentes y pruebas anteriores se conservan en el repositorio y su historial.

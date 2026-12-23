@@ -1,0 +1,4 @@
+# QA 0.9 — interfaz
+Motor de 0.8 (idéntico al motor 0.7), byte por byte sin cambios. 10/10 pruebas dirigidas de combate, respawn, torres, capturas, Guardián y tiempo final.
+Pruebas reales automatizadas del HTML autocontenido en Chromium: 320×568, 393×852, 844×390 y 1280×900. Selección de la Vanguardia (arte y valores cambian), iniciar, pausa y reanudación, atajos de escritorio, acción contextual de caza, toque/clic de mapa, combate, refugio, fin de la partida por avance del propio simulador y mérito tras recargar. Comprobación separada de salud crítica. Se verificó que el HUD de vida está junto a los controles, el icono de pausa existe y el arranque no desborda horizontalmente. No se probó en iPhone físico.
+Las capturas se revisaron y se retiró la duplicación del personaje en el fondo: ahora el bosque continua detrás del personaje principal, no hay una carta gigante para cada rol. La mejora visual no altera el equilibrio táctico. No se han medido usuarios humanos.
