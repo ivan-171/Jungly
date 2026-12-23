@@ -1,0 +1,44 @@
+[
+  {
+    "policy": "farm",
+    "wins": 0,
+    "losses": 4,
+    "draws": 0
+  },
+  {
+    "policy": "gank",
+    "wins": 2,
+    "losses": 2,
+    "draws": 0
+  },
+  {
+    "policy": "defend",
+    "wins": 1,
+    "losses": 3,
+    "draws": 0
+  },
+  {
+    "policy": "counter",
+    "wins": 0,
+    "losses": 4,
+    "draws": 0
+  },
+  {
+    "policy": "objective",
+    "wins": 3,
+    "losses": 1,
+    "draws": 0
+  },
+  {
+    "policy": "mixed",
+    "wins": 2,
+    "losses": 2,
+    "draws": 0
+  },
+  {
+    "policy": "random",
+    "wins": 0,
+    "losses": 4,
+    "draws": 0
+  }
+]
