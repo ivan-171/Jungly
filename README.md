@@ -1,4 +1,4 @@
-# Jungly · Frontera Viva 1.0 — Las Tres Marcas
+# Jungly · Frontera Viva 1.1 — El atlas de guerra
 
 Juego táctico de un jugador: una guerra autónoma, seis fortalezas y dos junglas. Elige Acechador, Vanguardia o Cazador y captura campamentos; tus soldados deciden el control territorial. Cada partida dura 3:15. Gana quien acumule mayor dominio. No hay micropagos ni ventajas permanentes de poder.
 
@@ -35,3 +35,9 @@ Referencias de diseño consultadas:
 - En partida se ve el progreso real del objetivo de cada rol: campamentos, bajas de tropas o Guardián. Se llena al realizar las acciones; la recompensa original de mérito se mantiene.
 - Tipografía de aventura Cinzel y cifras Barlow Condensed incluidas dentro del HTML bajo SIL OFL (licencias adjuntas). Escaramuza y reto diario siguen accesibles. Motor 0.8 intacto.
 - Fuentes: shell-v10.html, ui-v10.js, engine-v08.js. Ejecuta build-v10.py para regenerar index.html y pc.html. QA-v10.md contiene las pruebas.
+
+## 1.1 — El atlas de guerra
+En campaña recorres el Bosque del Vado, la Marca Otoñal y el Paso de la Escarcha, cada uno con vegetación, suelo y agua propios. La geometría táctica sigue siendo la misma; cambian las semillas que determinan los campamentos. La portada dirige la mirada al héroe elegido y la campaña, con objetivos y acciones legibles en móvil y escritorio.
+- Fuente: shell-v11.html, ui-v11.js, engine-v08.js.
+- Reproducir: python build-v11.py.
+- Pruebas: QA-v11.md.

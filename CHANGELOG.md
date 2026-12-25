@@ -24,3 +24,9 @@
 
 ## 1.0 — Las Tres Marcas
 Campaña persistente de tres batallas con resultados y sellos, progresión de objetivos durante el combate, menú integrado en selección de héroe, identidad tipográfica de aventura. Sin cambio de motor, combates, IA o guardados históricos.
+
+## 1.1 — El atlas de guerra
+- Nueva portada asimétrica, con tipografía de cartel, héroe a escala legible, propósito visible y navegación sin fichas de dashboard.
+- Las tres escaramuzas de campaña se distinguen por bioma: Bosque del Vado, Marca Otoñal y Paso de la Escarcha. Cambian vegetación, suelo, luz y agua, además de las semillas existentes; la geometría y las reglas no se alteran.
+- El mapa identifica la marca, mantiene los controles táctiles y muestra un breve aviso de llegada. Se redibuja al cambiar de partida.
+- Interfaz en horizontal revisada; controles principales visibles sin deslizar. Guardados, méritos y reto diario intactos.
