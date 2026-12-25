@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Los campamentos de inicio se pueden matar, sin curarse durante el encuentro",
+    "ok": true,
+    "detail": [
+      [
+        0,
+        "Lobos",
+        86,
+        1
+      ],
+      [
+        1,
+        "Jabalí",
+        81,
+        2
+      ],
+      [
+        2,
+        "Ratas",
+        107,
+        1
+      ],
+      [
+        3,
+        "Lobos",
+        86,
+        1
+      ],
+      [
+        4,
+        "Ratas",
+        107,
+        1
+      ],
+      [
+        5,
+        "Ratas",
+        107,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "Ogro peligroso para nivel 1; Guardián letal",
+    "ok": true,
+    "detail": {
+      "deaths": 1,
+      "bossHP": 299.45499999999976
+    }
+  },
+  {
+    "name": "Pasar cerca de un neutral no inicia combate",
+    "ok": true,
+    "detail": 113
+  },
+  {
+    "name": "Curación automática y daño de fortaleza rival",
+    "ok": true,
+    "detail": [
+      78.00000000000009,
+      48.000000000000085
+    ]
+  },
+  {
+    "name": "Respawn compartido y recompensa exacta",
+    "ok": true,
+    "detail": 23
+  },
+  {
+    "name": "El rival puede morir por defensas sin acreditar una baja al jugador",
+    "ok": true,
+    "detail": [
+      5.9,
+      0
+    ]
+  },
+  {
+    "name": "Una conquista requiere tropas, no el ataque directo del héroe",
+    "ok": true,
+    "detail": {
+      "owner": 0,
+      "captures": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "name": "Muerte, reaparición y protección breve",
+    "ok": true,
+    "detail": {
+      "hp": 113,
+      "shield": 2.3000000000000003
+    }
+  },
+  {
+    "name": "El Guardián mejora refuerzos de su propio bando",
+    "ok": true,
+    "detail": {
+      "buff": [
+        30.9,
+        0
+      ],
+      "boss": 1
+    }
+  },
+  {
+    "name": "Tiempo fijo, estado final, cifras finitas",
+    "ok": true,
+    "detail": {
+      "t": 41.399999999999785,
+      "score": [
+        21.850000000000176,
+        69.9000000000005
+      ],
+      "winner": 1
+    }
+  }
+]

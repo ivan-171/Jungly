@@ -1,4 +1,4 @@
-# Jungly · Frontera Viva 1.1 — El atlas de guerra
+# Jungly · Frontera Viva 1.2 — La última bandera
 
 Juego táctico de un jugador: una guerra autónoma, seis fortalezas y dos junglas. Elige Acechador, Vanguardia o Cazador y captura campamentos; tus soldados deciden el control territorial. Cada partida dura 3:15. Gana quien acumule mayor dominio. No hay micropagos ni ventajas permanentes de poder.
 
@@ -41,3 +41,9 @@ En campaña recorres el Bosque del Vado, la Marca Otoñal y el Paso de la Escarc
 - Fuente: shell-v11.html, ui-v11.js, engine-v08.js.
 - Reproducir: python build-v11.py.
 - Pruebas: QA-v11.md.
+
+## 1.2 — La última bandera
+Conquistar las seis fortalezas acaba la batalla inmediatamente para cualquiera de los bandos. Si al llegar a 3:15 no hay conquista total, gana el mayor dominio acumulado (empate si la diferencia es menor de 0,5). La portada y el HUD se replantearon desde una hoja de estilo nueva, eliminando el estilo verdoso y los recuadros de versiones previas. El mapa señala Alba en azul y Ceniza en rojo.
+- Reproducir: python build-v12.py.
+- Motor: engine-v12.js. Fuentes anteriores conservadas.
+- Pruebas: QA-v12.md.

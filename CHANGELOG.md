@@ -30,3 +30,8 @@ Campaña persistente de tres batallas con resultados y sellos, progresión de ob
 - Las tres escaramuzas de campaña se distinguen por bioma: Bosque del Vado, Marca Otoñal y Paso de la Escarcha. Cambian vegetación, suelo, luz y agua, además de las semillas existentes; la geometría y las reglas no se alteran.
 - El mapa identifica la marca, mantiene los controles táctiles y muestra un breve aviso de llegada. Se redibuja al cambiar de partida.
 - Interfaz en horizontal revisada; controles principales visibles sin deslizar. Guardados, méritos y reto diario intactos.
+
+## 1.2 — La última bandera
+- Corrección de una partida real: en cuanto un bando controla los seis puestos, gana inmediatamente, incluso si su dominio acumulado era inferior. A 5/6 el combate sigue; con puestos repartidos, el reloj y el dominio siguen decidiendo.
+- Nueva dirección de arte independiente: papel ilustrado, azul tinta y bermellón; portada sin tarjetas, controles sin marcos repetidos, tipografía Arial/nativa de lectura y Georgia solo para el título y resultado. Cambio de colores de facción en el mapa. No se han tocado las partidas guardadas.
+- Marcador de fortalezas explícito (3/6, 5/6, 6/6). La pantalla de conquista total prioriza el 6–0 y explica el resultado; el dominio real solo se registra como dato secundario. No se inventan puntos ni se altera el mérito.
