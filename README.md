@@ -1,4 +1,4 @@
-# Jungly · Frontera Viva 0.9 — Sombras del Vado
+# Jungly · Frontera Viva 1.0 — Las Tres Marcas
 
 Juego táctico de un jugador: una guerra autónoma, seis fortalezas y dos junglas. Elige Acechador, Vanguardia o Cazador y captura campamentos; tus soldados deciden el control territorial. Cada partida dura 3:15. Gana quien acumule mayor dominio. No hay micropagos ni ventajas permanentes de poder.
 
@@ -28,3 +28,10 @@ Referencias de diseño consultadas:
 - python3 build-v09.py reproduce index.html y pc.html.
 - node mechanics-v08.cjs ejecuta diez pruebas dirigidas.
 - QA-v09.md detalla pruebas y límites. Las fuentes y pruebas anteriores se conservan en el repositorio y su historial.
+
+## 1.0 — Las Tres Marcas
+- Campaña de tres escaramuzas en el valle con distinta semilla y distribución real de campamentos. Puedes elegir otro héroe antes de la siguiente partida y continuar la campaña tras cerrar y volver a abrir. Se guarda entre batallas, no a mitad de batalla.
+- Gana la expedición con más victorias que derrotas; empate = armisticio. Conserva mérito, victorias, récord diario y campañas ganadas por separado. Sin ventajas permanentes de poder.
+- En partida se ve el progreso real del objetivo de cada rol: campamentos, bajas de tropas o Guardián. Se llena al realizar las acciones; la recompensa original de mérito se mantiene.
+- Tipografía de aventura Cinzel y cifras Barlow Condensed incluidas dentro del HTML bajo SIL OFL (licencias adjuntas). Escaramuza y reto diario siguen accesibles. Motor 0.8 intacto.
+- Fuentes: shell-v10.html, ui-v10.js, engine-v08.js. Ejecuta build-v10.py para regenerar index.html y pc.html. QA-v10.md contiene las pruebas.

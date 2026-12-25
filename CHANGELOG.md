@@ -21,3 +21,6 @@
 - Un test de arrastre sintético intentaba capturar un pointer inexistente: se sustituyó por entrada táctil real en Chromium y puntero nativo en WebKit.
 - La comprobación de la cámara en WebKit se adelantaba al siguiente frame: el test ahora espera a que aparezca el control de recentrado.
 - Se normalizó el instante final a 195 para evitar residuos de coma flotante.
+
+## 1.0 — Las Tres Marcas
+Campaña persistente de tres batallas con resultados y sellos, progresión de objetivos durante el combate, menú integrado en selección de héroe, identidad tipográfica de aventura. Sin cambio de motor, combates, IA o guardados históricos.
